@@ -1,0 +1,30 @@
+:root { color-scheme: light; --paper:#faf8f1; --ink:#103b36; --body:#344e49; --forest:#0a3935; --jade:#056455; --gold:#edcb91; --rule:#cfd7ca; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--body); font: 1.06rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+header { background:radial-gradient(ellipse at 80% 75%,#10564a,transparent 62%),var(--forest); color:var(--paper) }
+.wrap { width:min(53rem,89%); margin-inline:auto }
+nav, footer, nav a, nav div { display:flex; align-items:center }
+nav, footer { justify-content:space-between; flex-wrap:wrap; gap: .3rem 1rem; font-size:.94rem }
+nav { border-bottom:1px solid #ffffff35; padding:1rem 0 }
+nav div { gap:clamp(1rem,4vw,2rem) }
+a { color:var(--jade); text-underline-offset:.2em; overflow-wrap:anywhere }
+nav a { min-height:44px; text-decoration:none; color:inherit }
+nav a[aria-current],nav a:hover { color:var(--gold); text-decoration:underline; text-underline-offset:.42em }
+.brand { font:1.55rem Georgia,serif; gap:.45rem }
+.brand svg { color:var(--gold); width:1.3em; height:1.3em }
+.intro { padding:clamp(2rem,6vw,4rem) 0 }
+.intro p { color:var(--gold); margin:0 0 .7rem; letter-spacing:.12em; font-size:.77rem; text-transform:uppercase; font-weight:600 }
+h1,h2 { font-family:Georgia,serif; font-weight:normal; line-height:1.14; text-wrap:balance }
+h1 { font-size:clamp(2.55rem,7vw,4.25rem); margin:0; letter-spacing:-.04em }
+h2 { font-size:clamp(1.6rem,4vw,2rem); color:var(--ink); margin:0 0 .75rem; letter-spacing:-.02em }
+p { margin:.55rem 0; max-width:66ch }
+strong { color:var(--ink); font-weight:600 }
+main { padding-top:1rem }
+section { padding:1.65rem 0; border-bottom:1px solid var(--rule) }
+section:last-child { border:0 }
+.contact { display:inline-flex; align-items:center; gap:1rem; border-radius:.55rem; padding:.7rem 1rem; background:var(--jade); color:white; margin-top:.45rem; text-decoration:none; max-width:100%; font-size:1rem }
+.contact:hover { background:var(--ink) }
+footer { border-top:1px solid var(--rule); padding:1.2rem 0 2rem }
+footer a { display:inline-flex; align-items:center; min-height:44px }
+a:focus-visible { outline:3px solid #cc8c2f; outline-offset:4px }
+@media (max-width:360px) { nav { font-size:.9rem } .brand { font-size:1.35rem } .brand svg { display:none } }
